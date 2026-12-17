@@ -1,0 +1,39 @@
+# Set your private keys and environment variables here
+
+OPENAI_API_KEY=xxxxx
+
+# Enable LangSmith tracing
+LANGCHAIN_TRACING_V2=true
+LANGCHAIN_API_KEY=xxxxx
+LANGCHAIN_PROJECT=default
+LANGCHAIN_ENDPOINT=https://api.smith.langchain.com
+
+OPENAI_API_KEY=sk-proj-ZemOF7xxxx
+
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=sysadmin435%
+DB_NAME=training_test
+DB_PORT=3306
+
+UPSTASH_REDIS_REST_URL="https://musical-cow-59065.upstash.io"
+UPSTASH_REDIS_REST_TOKEN="Aea5AAIncDE5Nzg2NDEzMmRkZmxxxxU"
+
+UPSTASH_VECTOR_REST_URL="https://gorgeous-louse-80058-us1-vector.upstash.io"
+UPSTASH_VECTOR_REST_TOKEN="ABgFMGdvcmdlb3VzLWxvxxxx"
+
+PINECONE_API_KEY=pcsk_6sq5CR_BSxSNahNwYz295szxxx
+
+MCP_API_KEY=VzLWxvdXNlLTgwMDU4LXVxxx
+MCP_API_KEY_2=VzLWxvdXNlLTgwMDU4LXVzxxxxx
+
+MCP_URL="http://localhost:8004/mcp"
+API_KEY="myapikey-1234"
+FASTMCP_STATELESS_HTTP="true"
+
+# Enable LangSmith tracing
+LANGCHAIN_TRACING_V2=true
+LANGCHAIN_API_KEY=lsv2_pt_2fa2649xxxxxx
+LANGCHAIN_PROJECT=default
+LANGCHAIN_ENDPOINT=https://api.smith.langchain.com
+
